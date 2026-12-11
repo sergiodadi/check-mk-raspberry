@@ -11,7 +11,7 @@ Checkmk does not publish ARM packages. This repository provides `.deb` packages 
 | Debian | Latest release | Package |
 |---|---|---|
 | **13 trixie** | [2.5.0p22](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p22-trixie) | `check-mk-community-2.5.0p22_0.trixie_arm64.deb` |
-| **12 bookworm** | [2.5.0p22](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p22-bookworm) | `check-mk-community-2.5.0p22_0.bookworm_arm64.deb` |
+| **12 bookworm** | [2.5.0p23](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p23-bookworm) | `check-mk-community-2.5.0p23_0.bookworm_arm64.deb` |
 
 ### Ubuntu
 
@@ -26,6 +26,7 @@ GitHub marks only one release as *Latest*; use these tables to find the latest p
 
 | Checkmk | Edition | Target | Package |
 |---|---|---|---|
+| **2.5.0p23** | Community | Debian 12 / Raspberry Pi OS **bookworm**, **arm64** | `check-mk-community-2.5.0p23_0.bookworm_arm64.deb` |
 | **2.5.0p22** | Community | Debian 12 / Raspberry Pi OS **bookworm**, **arm64** | `check-mk-community-2.5.0p22_0.bookworm_arm64.deb` |
 | **2.5.0p22** | Community | Debian 13 / Raspberry Pi OS **trixie**, **arm64** | `check-mk-community-2.5.0p22_0.trixie_arm64.deb` |
 | **2.5.0p22** | Community | Ubuntu **24.04 noble**, **arm64** | `check-mk-community-2.5.0p22_0.noble_arm64.deb` |
@@ -103,6 +104,7 @@ To build **Checkmk 2.4 Raw** for Debian 13 trixie, use `build/build-checkmk-2.4.
 
 | Date | Version | Target |
 |---|---|---|
+| 2026-12 | [2.5.0p23-bookworm](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p23-bookworm) (Community) | bookworm arm64 |
 | 2026-12 | [2.5.0p22-resolute](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p22-resolute) (Community) | Ubuntu 26.04 resolute arm64 |
 | 2026-12 | [2.5.0p22-noble](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p22-noble) (Community) | Ubuntu 24.04 noble arm64 |
 | 2026-12 | [2.5.0p22-trixie](https://github.com/sergiodadi/check-mk-raspberry/releases/tag/2.5.0p22-trixie) (Community) | trixie arm64 |
